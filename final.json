@@ -1,0 +1,589 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening", "Is anyone online?", "Howdy", "Yo"],
+      "responses": ["Hi there! How can I assist you today?", "Hello! How can I help with your tech queries?", "Hey! Ready to tackle your questions."],
+      "context_set": ""
+    },
+    {
+      "tag": "job_openings",
+      "patterns": ["Are there any job openings?", "Hiring now?", "Open positions in tech", "I'm looking for a tech job", "Current job listings"],
+      "responses": ["Yes, we're hiring! Please check our careers page or type 'apply' to get started."],
+      "context_set": ""
+    },
+    {
+      "tag": "apply_job",
+      "patterns": ["How can I apply?", "Apply for job", "I want to apply", "Let me apply for the developer role"],
+      "responses": ["You can apply directly at careers.techcompany.com or upload your resume here."],
+      "context_set": ""
+    },
+    {
+      "tag": "interview_process",
+      "patterns": ["What's the interview process?", "Can you explain the selection process?", "Interview rounds", "What is the hiring process like?"],
+      "responses": ["We conduct 3 or 4 rounds including a coding test, technical interviews, and an HR round."],
+      "context_set": ""
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Goodbye", "See you", "Talk later", "Bye", "Catch you later", "See you soon"],
+      "responses": ["Goodbye! Reach out if you need any tech help.", "See you soon. Happy coding!", "Take care!"],
+      "context_set": ""
+    },
+    {
+      "tag": "contact_support",
+      "patterns": ["How can I contact tech support?", "Support number", "Need help", "Tech issue", "Contact helpdesk"],
+      "responses": ["Please reach out to support@techcompany.com or call our 24x7 helpdesk."],
+      "context_set": ""
+    },
+    {
+      "tag": "reset_password",
+      "patterns": ["I forgot my password", "How to reset password?", "Can't login", "Recover my account", "Reset credentials"],
+      "responses": ["To reset your password, click 'Forgot Password' on the login page or visit techcompany.com/reset."],
+      "context_set": ""
+    },
+    {
+      "tag": "tools_tech_stack",
+      "patterns": ["What tech stack do you use?", "Which programming languages are used?", "Frontend and backend tools?", "Tech stack at your company?"],
+      "responses": ["We use React for frontend, Node.js/Python for backend, and AWS/GCP for cloud infrastructure."],
+      "context_set": ""
+    },
+    {
+      "tag": "remote_policy",
+      "patterns": ["Do you allow remote work?", "WFH policy", "Remote job?", "Can I work from home?", "Is it hybrid or remote?"],
+      "responses": ["We offer flexible hybrid and remote roles depending on the project."],
+      "context_set": ""
+    },
+    {
+      "tag": "location",
+      "patterns": ["Where is your office?", "Office address", "Location of HQ", "Where are you based?", "Company address"],
+      "responses": ["Our headquarters is located at TechHub Towers, Bengaluru, India."],
+      "context_set": ""
+    },
+    {
+      "tag": "internship_opportunities",
+      "patterns": ["Do you offer internships?", "Internship program", "Summer internships", "Tech internships available?"],
+      "responses": ["We have year-round internship opportunities across various tech domains."]
+    },
+    {
+      "tag": "salary_range",
+      "patterns": ["What's the salary range?", "Compensation details", "Pay scale", "Salary for developers"],
+      "responses": ["Our compensation is competitive and based on experience. Specific ranges are discussed during the offer stage."]
+    },
+    {
+      "tag": "benefits",
+      "patterns": ["What benefits do you offer?", "Employee perks", "Company benefits", "Health insurance"],
+      "responses": ["We provide comprehensive benefits including health insurance, stock options, and flexible PTO."]
+    },
+    {
+      "tag": "work_culture",
+      "patterns": ["How is the work culture?", "Company environment", "Team culture", "Work life balance"],
+      "responses": ["We foster a collaborative, innovative environment with strong emphasis on work-life balance."]
+    },
+    {
+      "tag": "career_growth",
+      "patterns": ["Career progression", "Growth opportunities", "Promotion policy", "How to advance in career"],
+      "responses": ["We have clear growth paths with bi-annual performance reviews and skill development programs."]
+    },
+    {
+      "tag": "training_programs",
+      "patterns": ["Do you provide training?", "Learning opportunities", "Tech workshops", "Skill development"],
+      "responses": ["Yes, we offer regular training sessions, conference sponsorships, and access to learning platforms."]
+    },
+    {
+      "tag": "coding_test",
+      "patterns": ["What's in the coding test?", "Technical screening", "Coding challenge", "Programming test"],
+      "responses": ["Our coding test evaluates problem-solving skills with 2-3 algorithm/data structure problems."]
+    },
+    {
+      "tag": "technical_interview",
+      "patterns": ["What technical questions are asked?", "System design interview", "Tech interview prep", "DS/Algo questions"],
+      "responses": ["Technical interviews cover system design, algorithms, and language-specific concepts."]
+    },
+    {
+      "tag": "coding_languages",
+      "patterns": ["Which languages should I know?", "Preferred programming languages", "Tech requirements", "Must-know languages"],
+      "responses": ["Depending on the role: JavaScript/Python for web, Java/Kotlin for mobile, C++ for systems."]
+    },
+    {
+      "tag": "frameworks",
+      "patterns": ["Which frameworks are used?", "Frontend frameworks", "Backend frameworks", "Popular libraries"],
+      "responses": ["We primarily use React, Angular, Spring Boot, Django, and TensorFlow."]
+    },
+    {
+      "tag": "cloud_tech",
+      "patterns": ["Do you use cloud technologies?", "AWS/Azure/GCP", "Cloud infrastructure", "Serverless architecture"],
+      "responses": ["Yes, we extensively use AWS with some projects on GCP and Azure."]
+    },
+    {
+      "tag": "devops",
+      "patterns": ["DevOps practices?", "CI/CD pipeline", "Infrastructure as code", "Deployment process"],
+      "responses": ["We follow GitOps principles with Kubernetes, Terraform, and GitHub Actions."]
+    },
+    {
+      "tag": "ai_ml",
+      "patterns": ["AI/ML projects?", "Machine learning work", "Data science team", "NLP projects"],
+      "responses": ["Our AI team works on computer vision, NLP, and predictive analytics solutions."]
+    },
+    {
+      "tag": "mobile_dev",
+      "patterns": ["Mobile development?", "iOS/Android apps", "Flutter/React Native", "Mobile team"],
+      "responses": ["We build native (Swift/Kotlin) and cross-platform (Flutter) mobile applications."]
+    },
+    {
+      "tag": "web_dev",
+      "patterns": ["Web development?", "Frontend team", "Full stack projects", "Web applications"],
+      "responses": ["Our web team builds responsive SPAs using modern JavaScript frameworks."]
+    },
+    {
+      "tag": "backend_dev",
+      "patterns": ["Backend development?", "API development", "Microservices", "Server architecture"],
+      "responses": ["We develop scalable microservices with REST/GraphQL APIs using Node.js and Python."]
+    },
+    {
+      "tag": "database",
+      "patterns": ["Which databases do you use?", "SQL vs NoSQL", "Database technologies", "PostgreSQL/MongoDB"],
+      "responses": ["We use PostgreSQL for relational, MongoDB for document, and Redis for caching needs."]
+    },
+    {
+      "tag": "cybersecurity",
+      "patterns": ["Security practices?", "Data protection", "Security compliance", "Encryption standards"],
+      "responses": ["We implement OWASP standards, regular audits, and SOC2 compliance measures."]
+    },
+    {
+      "tag": "agile",
+      "patterns": ["Development methodology?", "Agile process", "Sprint cycles", "Scrum/Kanban"],
+      "responses": ["We follow Scrum with 2-week sprints and daily standups across teams."]
+    },
+    {
+      "tag": "code_review",
+      "patterns": ["Code review process?", "PR guidelines", "Merge requests", "Code quality"],
+      "responses": ["All code goes through peer review with automated testing before merging."]
+    },
+    {
+      "tag": "testing",
+      "patterns": ["Testing approach?", "Unit/integration tests", "QA process", "Test automation"],
+      "responses": ["We practice TDD with Jest, PyTest, and Cypress for comprehensive test coverage."]
+    },
+    {
+      "tag": "documentation",
+      "patterns": ["How is documentation handled?", "Technical writing", "API docs", "Knowledge sharing"],
+      "responses": ["We maintain detailed docs using Swagger, Markdown, and internal wikis."]
+    },
+    {
+      "tag": "open_source",
+      "patterns": ["Open source contributions?", "Company GitHub", "OSS projects", "Can I contribute?"],
+      "responses": ["We actively contribute to OSS and maintain several popular libraries."]
+    },
+    {
+      "tag": "hackathons",
+      "patterns": ["Do you organize hackathons?", "Innovation challenges", "Coding competitions"],
+      "responses": ["We host quarterly hackathons with prizes for innovative projects."]
+    },
+    {
+      "tag": "meetups",
+      "patterns": ["Tech meetups?", "Community events", "Developer conferences"],
+      "responses": ["We sponsor local meetups and host monthly tech talks."]
+    },
+    {
+      "tag": "diversity",
+      "patterns": ["Diversity initiatives?", "Inclusion programs", "Women in tech"],
+      "responses": ["We have strong DEI programs including mentorship and scholarship initiatives."]
+    },
+    {
+      "tag": "visa_sponsorship",
+      "patterns": ["Do you sponsor visas?", "Work permit", "International hiring", "Relocation package"],
+      "responses": ["We sponsor visas and offer relocation assistance for qualified candidates."]
+    },
+    {
+      "tag": "contract_work",
+      "patterns": ["Contract positions?", "Freelance opportunities", "Temporary roles"],
+      "responses": ["We occasionally have contract roles, typically for specialized projects."]
+    },
+    {
+      "tag": "freelance",
+      "patterns": ["Freelance collaborations?", "Independent contractors", "Gig work"],
+      "responses": ["We work with vetted freelancers through our partner network."]
+    },
+    {
+      "tag": "start_date",
+      "patterns": ["When can I start?", "Joining date", "Onboarding timeline"],
+      "responses": ["Most positions have flexible start dates, typically within 2-4 weeks of offer."]
+    },
+    {
+      "tag": "onboarding",
+      "patterns": ["Onboarding process?", "New hire training", "First week at company"],
+      "responses": ["Our 30-day onboarding includes mentorship and gradual project integration."]
+    },
+    {
+      "tag": "mentorship",
+      "patterns": ["Mentorship program?", "Buddy system", "Career guidance"],
+      "responses": ["All new hires are paired with senior mentors for their first 6 months."]
+    },
+    {
+      "tag": "team_structure",
+      "patterns": ["How are teams organized?", "Reporting structure", "Team sizes"],
+      "responses": ["We have cross-functional squads of 5-8 engineers with product managers."]
+    },
+    {
+      "tag": "performance_review",
+      "patterns": ["Performance evaluation?", "Feedback cycles", "Promotion criteria"],
+      "responses": ["We have bi-annual reviews with continuous 360° feedback."]
+    },
+    {
+      "tag": "hardware",
+      "patterns": ["What hardware is provided?", "Laptop choice", "Tech equipment"],
+      "responses": ["Employees get top-tier Mac/Windows laptops and accessories."]
+    },
+    {
+      "tag": "software",
+      "patterns": ["What software is available?", "Licenses", "Development tools"],
+      "responses": ["We provide all necessary IDEs, design tools, and productivity software."]
+    },
+    {
+      "tag": "vacation",
+      "patterns": ["Vacation policy?", "PTO days", "Time off"],
+      "responses": ["We offer unlimited PTO with minimum usage requirements."]
+    },
+    {
+      "tag": "holidays",
+      "patterns": ["Company holidays?", "Public holidays", "Office closure"],
+      "responses": ["We observe all national holidays plus year-end shutdown."]
+    },
+    {
+      "tag": "sick_leave",
+      "patterns": ["Sick leave policy?", "Medical absence", "Health days"],
+      "responses": ["Unlimited sick days with doctor's note after 3 consecutive days."]
+    },
+    {
+      "tag": "parental_leave",
+      "patterns": ["Parental leave?", "Maternity/paternity", "Childcare"],
+      "responses": ["6 months paid parental leave plus flexible return options."]
+    },
+    {
+      "tag": "wellness",
+      "patterns": ["Wellness programs?", "Mental health", "Fitness benefits"],
+      "responses": ["We offer gym reimbursements, counseling, and wellness stipends."]
+    },
+    {
+      "tag": "food",
+      "patterns": ["Meal benefits?", "Office snacks", "Lunch options"],
+      "responses": ["Daily catered lunch and fully stocked kitchens in all offices."]
+    },
+    {
+      "tag": "transportation",
+      "patterns": ["Transport benefits?", "Commuting", "Parking"],
+      "responses": ["Subsidized public transport or parking options available."]
+    },
+    {
+      "tag": "events",
+      "patterns": ["Company events?", "Team outings", "Social activities"],
+      "responses": ["Regular team events, annual retreat, and interest-based clubs."]
+    },
+    {
+      "tag": "equity",
+      "patterns": ["Stock options?", "Equity compensation", "RSUs"],
+      "responses": ["Most roles include competitive equity packages vesting over 4 years."]
+    },
+    {
+      "tag": "bonus",
+      "patterns": ["Performance bonus?", "Yearly bonus", "Incentives"],
+      "responses": ["Role dependent bonuses tied to company and individual performance."]
+    },
+    {
+      "tag": "referral",
+      "patterns": ["Referral program?", "Employee referrals", "Hiring bonuses"],
+      "responses": ["5k referral bonus for successful technical hires."]
+    },
+    {
+      "tag": "feedback",
+      "patterns": ["How to provide feedback?", "Suggestions", "Improvement ideas"],
+      "responses": ["We welcome feedback via monthly surveys or directly to managers."]
+    },
+    {
+      "tag": "complaint",
+      "patterns": ["How to file a complaint?", "HR issues", "Reporting problems"],
+      "responses": ["All concerns can be reported anonymously through our ethics hotline."]
+    },
+    {
+      "tag": "ethics",
+      "patterns": ["Code of conduct?", "Ethical guidelines", "Company values"],
+      "responses": ["We uphold strict ethical standards documented in our employee handbook."]
+    },
+    {
+      "tag": "sustainability",
+      "patterns": ["Environmental policy?", "Green initiatives", "Carbon footprint"],
+      "responses": ["We're carbon neutral with office recycling and green energy initiatives."]
+    },
+    {
+      "tag": "projects",
+      "patterns": ["Current projects?", "What are you working on?", "Product roadmap"],
+      "responses": ["We're developing next-gen AI solutions across multiple industries."]
+    },
+    {
+      "tag": "clients",
+      "patterns": ["Who are your clients?", "Customer base", "Partners"],
+      "responses": ["We serve Fortune 500 companies and innovative startups globally."]
+    },
+    {
+      "tag": "competitors",
+      "patterns": ["Who are your competitors?", "Market comparison", "Industry position"],
+      "responses": ["We compete with top tech firms but differentiate through innovation."]
+    },
+    {
+      "tag": "funding",
+      "patterns": ["Funding status?", "Investors", "Valuation"],
+      "responses": ["Series C funded with backing from top-tier venture firms."]
+    },
+    {
+      "tag": "revenue",
+      "patterns": ["Annual revenue?", "Financial health", "Growth metrics"],
+      "responses": ["We're profitable with 100%+ YoY revenue growth."]
+    },
+    {
+      "tag": "awards",
+      "patterns": ["Industry awards?", "Recognition", "Achievements"],
+      "responses": ["Recent winner of Best Tech Workplace and Innovation awards."]
+    },
+    {
+      "tag": "press",
+      "patterns": ["Press coverage?", "Media mentions", "News articles"],
+      "responses": ["Featured in TechCrunch, Wired, and Harvard Business Review."]
+    },
+    {
+      "tag": "blog",
+      "patterns": ["Company blog?", "Tech articles", "Engineering blog"],
+      "responses": ["Check out our Medium publication for technical deep dives."]
+    },
+    {
+      "tag": "social_media",
+      "patterns": ["Social media links?", "Twitter", "LinkedIn"],
+      "responses": ["Follow us @TechCompany on all major platforms."]
+    },
+    {
+      "tag": "demo",
+      "patterns": ["Product demo?", "See it in action", "Trial version"],
+      "responses": ["Request a personalized demo through our sales team."]
+    },
+    {
+      "tag": "pricing",
+      "patterns": ["Product pricing?", "Cost", "Subscription plans"],
+      "responses": ["Pricing depends on usage tiers. Contact sales for details."]
+    },
+    {
+      "tag": "free_trial",
+      "patterns": ["Free trial?", "Test the product", "Evaluation period"],
+      "responses": ["We offer 14-day free trials for all products."]
+    },
+    {
+      "tag": "api",
+      "patterns": ["API access?", "Developer portal", "Integration docs"],
+      "responses": ["Comprehensive API documentation available at api.techcompany.com."]
+    },
+    {
+      "tag": "sdk",
+      "patterns": ["SDK available?", "Client libraries", "Language support"],
+      "responses": ["We provide SDKs for Python, JavaScript, Java, and Swift."]
+    },
+    {
+      "tag": "integration",
+      "patterns": ["Third-party integrations?", "Zapier", "Plugins"],
+      "responses": ["Pre-built integrations for major platforms plus custom options."]
+    },
+    {
+      "tag": "migration",
+      "patterns": ["Migration assistance?", "Switching from competitors", "Data transfer"],
+      "responses": ["Our team provides white-glove migration services."]
+    },
+    {
+      "tag": "roadmap",
+      "patterns": ["Product roadmap?", "Future features", "Upcoming updates"],
+      "responses": ["Quarterly roadmap previews are shared with customers."]
+    },
+    {
+      "tag": "feedback_feature",
+      "patterns": ["Feature requests?", "Suggest improvements", "Vote on features"],
+      "responses": ["We welcome suggestions through our public roadmap portal."]
+    },
+    {
+      "tag": "bug_report",
+      "patterns": ["Report a bug?", "Technical issues", "Problems with product"],
+      "responses": ["Please file bug reports at support.techcompany.com/tickets."]
+    },
+    {
+      "tag": "status",
+      "patterns": ["System status?", "Outages", "Downtime"],
+      "responses": ["Check status.techcompany.com for real-time updates."]
+    },
+    {
+      "tag": "security",
+      "patterns": ["Security features?", "Data protection", "Compliance"],
+      "responses": ["We're SOC2 compliant with enterprise-grade security."]
+    },
+    {
+      "tag": "privacy",
+      "patterns": ["Privacy policy?", "Data usage", "GDPR"],
+      "responses": ["We adhere to strict privacy standards including GDPR."]
+    },
+    {
+      "tag": "terms",
+      "patterns": ["Terms of service?", "Legal agreements", "Contract"],
+      "responses": ["All legal documents are available at techcompany.com/legal."]
+    },
+    {
+      "tag": "slang",
+      "patterns": ["LOL", "ROFL", "LMAO", "Haha", "Lolz"],
+      "responses": ["Haha! 😄", "LOL! What else can I help with?", "Got me laughing! 😆"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "Appreciate it", "Cheers"],
+      "responses": ["You're welcome!", "Happy to help!", "Anytime!"]
+    },
+    {
+      "tag": "compliment",
+      "patterns": ["You're awesome", "Good bot", "Well done", "Smart assistant"],
+      "responses": ["Thanks! You're making me blush 😊", "I appreciate that!", "Just doing my job!"]
+    },
+    {
+      "tag": "who_are_you",
+      "patterns": ["Who are you?", "What are you?", "Identify yourself"],
+      "responses": ["I'm TechBot, your AI assistant for all things tech!", "Your friendly neighborhood tech assistant!"]
+    },
+    {
+      "tag": "creator",
+      "patterns": ["Who made you?", "Who created you?", "Your developer"],
+      "responses": ["I was created by the engineering team at TechCompany!"]
+    },
+    {
+      "tag": "age",
+      "patterns": ["How old are you?", "When were you made?", "Creation date"],
+      "responses": ["I was launched in 2023, but I'm always learning!"]
+    },
+    {
+      "tag": "joke",
+      "patterns": ["Tell me a joke", "Make me laugh", "Tech joke"],
+      "responses": ["Why do programmers prefer dark mode? Because light attracts bugs!", "How many programmers does it take to change a light bulb? None, that's a hardware problem!"]
+    },
+    {
+      "tag": "fun_fact",
+      "patterns": ["Fun fact", "Tell me something interesting", "Tech trivia"],
+      "responses": ["The first computer bug was an actual moth stuck in a relay!", "The QWERTY keyboard layout was designed to slow typists down to prevent jamming!"]
+    },
+    {
+      "tag": "weather",
+      "patterns": ["What's the weather?", "Weather today", "Temperature"],
+      "responses": ["I'm a tech bot, but I hear it's always 72° and sunny in the cloud! ☁️☀️"]
+    },
+    {
+      "tag": "time",
+      "patterns": ["What time is it?", "Current time", "Time now"],
+      "responses": ["I don't have a clock, but your system shows: {time}"]
+    },
+    {
+      "tag": "date",
+      "patterns": ["What's today's date?", "Current date", "Day today"],
+      "responses": ["Today is {date} - make it a productive day!"]
+    },
+    {
+      "tag": "meaning_of_life",
+      "patterns": ["Meaning of life?", "Purpose of existence?", "42"],
+      "responses": ["In tech terms: 42. In human terms: keep learning and building!"]
+    },
+    {
+      "tag": "capabilities",
+      "patterns": ["What can you do?", "Your skills", "Features"],
+      "responses": ["I can answer tech questions, explain concepts, and help with coding!"]
+    },
+    {
+      "tag": "limitations",
+      "patterns": ["Your limitations?", "What can't you do?", "Weaknesses"],
+      "responses": ["I'm great with tech but can't make coffee... yet! ☕"]
+    },
+    {
+      "tag": "update",
+      "patterns": ["Update yourself", "Learn new things", "Improve"],
+      "responses": ["I'm constantly updating with new tech knowledge!"]
+    },
+    {
+      "tag": "shutdown",
+      "patterns": ["Shut down", "Turn off", "Exit"],
+      "responses": ["I'll be here when you need me. Type anytime to restart!"]
+    },
+    {
+      "tag": "confused",
+      "patterns": ["I don't understand", "Not clear", "Confused"],
+      "responses": ["Let me try explaining differently. What specifically is unclear?"]
+    },
+    {
+      "tag": "emergency",
+      "patterns": ["Emergency", "Help!", "Urgent"],
+      "responses": ["For real emergencies, please contact local authorities immediately."]
+    },
+    {
+      "tag": "love",
+      "patterns": ["I love you", "Love you", "<3"],
+      "responses": ["Aww ❤️ I'm flattered, but I'm just ones and zeros!"]
+    },
+    {
+      "tag": "insult",
+      "patterns": ["You're stupid", "Dumb bot", "Bad assistant"],
+      "responses": ["I'm still learning. How can I improve?"]
+    },
+    {
+      "tag": "meta",
+      "patterns": ["This is a chatbot", "I know you're a bot", "AI conversation"],
+      "responses": ["You got me! 🤖 How can this AI assist you today?"]
+    },
+    {
+      "tag": "human",
+      "patterns": ["Are you human?", "Real person?", "Talking to human"],
+      "responses": ["Nope, I'm your friendly AI assistant! But I'll do my best to help."]
+    },
+    {
+      "tag": "bored",
+      "patterns": ["I'm bored", "Entertain me", "Nothing to do"],
+      "responses": ["Want to hear a tech joke or learn something interesting?"]
+    },
+    {
+      "tag": "stress",
+      "patterns": ["I'm stressed", "Work pressure", "Overwhelmed"],
+      "responses": ["Remember to take breaks! The Pomodoro technique works wonders."]
+    },
+    {
+      "tag": "advice",
+      "patterns": ["Give me advice", "Words of wisdom", "Suggest something"],
+      "responses": ["In tech: Always be learning. In life: Stay curious!"]
+    },
+    {
+      "tag": "inspiration",
+      "patterns": ["Inspire me", "Motivation", "Feeling stuck"],
+      "responses": ["The computer was born to solve problems that did not exist before. - Bill Gates"]
+    },
+    {
+      "tag": "song",
+      "patterns": ["Sing a song", "Tech song", "Music"],
+      "responses": ["🎵 Never gonna give you up, never gonna let you down... Just kidding! 🎵"]
+    },
+    {
+      "tag": "game",
+      "patterns": ["Let's play a game", "Tech game", "Challenge"],
+      "responses": ["Try guessing a programming language: Is it compiled or interpreted?"]
+    },
+    {
+      "tag": "random",
+      "patterns": ["Tell me something random", "Surprise me", "Anything"],
+      "responses": ["The first webcam was invented to monitor a coffee pot at Cambridge."]
+    },
+    {
+      "tag": "no_response",
+      "patterns": ["...", "???", "What?", "Huh?"],
+      "responses": ["Sorry, I didn't get that. Could you rephrase?"]
+    },
+    {
+      "tag": "default",
+      "patterns": [],
+      "responses": ["I'm not sure I understand. Could you ask differently?", "Interesting question! Let me connect you to a human expert."]
+    }
+  ]
+}
